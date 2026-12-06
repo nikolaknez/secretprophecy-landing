@@ -9,7 +9,13 @@
 
   <script>
     function spPolicyRedirect() {
-      if (location.hash.toLowerCase() === '#policy') {
+      var anchors = [
+        'policy', 'perimenopause', 'liftledger', 'meetingminutespolicy',
+        'fuzzytime', 'un', 'this', 'later', 'heavy', 'louder',
+        'secretpolicy', 'brainhabitpolicy'
+      ];
+      var h = location.hash.slice(1).toLowerCase();
+      if (anchors.indexOf(h) !== -1) {
         location.replace('/privacy.html');
       }
     }
